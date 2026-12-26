@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T02:52:17.453Z",
+  "generatedAt": "2026-12-26T09:41:34.328Z",
   "ranking": {
     "date": "2026-12-26",
     "tweetUrl": null,
     "top": [
       {
-        "id": "e413ccc9751005b8",
-        "title": "【予約】[新品ボックス]ホロビートカードゲーム 拡張パック第二弾 双重合身 ダブルオーバービート【HB-BP02】(1BOX=30パック) [2701/16]",
-        "url": "https://www.c-labo-online.jp/product/425390",
+        "id": "b0cfd665bfd3bee0",
+        "title": "※1月9日まで受付※【予約】[新品ボックス]DIVINE CROSS ディヴァインクロス ブースターパック 『LAST ORIGIN Vol.2』(1BOX=20パック) [再販/2702]",
+        "url": "https://www.c-labo-online.jp/product/430543",
         "sourceName": "カードラボ 新作予約",
-        "publishedAt": "2026-12-26T02:52:17.453Z",
+        "publishedAt": "2026-12-26T09:41:34.328Z",
         "publishedAtKnown": true,
         "summary": "",
         "ips": [
@@ -19,7 +19,7 @@
         ],
         "intentTags": [
           "予約",
-          "新弾"
+          "再販"
         ],
         "score": 86.1,
         "thumbnail": null,
@@ -27,11 +27,11 @@
         "rank": 1,
         "kind": "news",
         "tier": "shop",
-        "destUrl": "https://www.c-labo-online.jp/product/425390",
+        "destUrl": "https://www.c-labo-online.jp/product/430543",
         "destLabel": "カードラボ",
         "startsAt": null,
-        "deadline": null,
-        "applyVerified": false,
+        "deadline": "2027-01-09T14:59:00.000Z",
+        "applyVerified": true,
         "applyStatusUnknown": false,
         "destIsEntry": false,
         "prefecture": "",
@@ -43,7 +43,7 @@
         "title": "【予約商品】 2027年1月16日発売 ホロビート HB-BP02 拡張パック第二弾 「双重合身」 1BOX（お1人様 6 BOXまで）",
         "url": "https://pao-onlineshop.com/view/item/000000161556",
         "sourceName": "通販のPAO 予約商品",
-        "publishedAt": "2026-12-26T02:52:17.453Z",
+        "publishedAt": "2026-12-26T09:41:34.328Z",
         "publishedAtKnown": true,
         "summary": "",
         "ips": [
@@ -76,7 +76,7 @@
         "title": "【抽選販売】ONE PIECEカードゲーム エクストラブースター EAST BLUE 【EB-06】",
         "url": "https://p-bandai.jp/item/item-1000262950",
         "sourceName": "プレミアムバンダイ カードダス",
-        "publishedAt": "2026-12-26T02:52:17.453Z",
+        "publishedAt": "2026-12-26T09:41:34.328Z",
         "publishedAtKnown": false,
         "summary": "",
         "ips": [
@@ -107,11 +107,110 @@
   },
   "items": [
     {
+      "id": "b0cfd665bfd3bee0",
+      "title": "※1月9日まで受付※【予約】[新品ボックス]DIVINE CROSS ディヴァインクロス ブースターパック 『LAST ORIGIN Vol.2』(1BOX=20パック) [再販/2702]",
+      "url": "https://www.c-labo-online.jp/product/430543",
+      "sourceName": "カードラボ 新作予約",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "lottery",
+        "newtcg"
+      ],
+      "intentTags": [
+        "予約",
+        "再販"
+      ],
+      "score": 86.1,
+      "thumbnail": null,
+      "isRanked": true,
+      "rank": 1,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://www.c-labo-online.jp/product/430543",
+      "destLabel": "カードラボ",
+      "startsAt": null,
+      "deadline": "2027-01-09T14:59:00.000Z",
+      "applyVerified": true,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
+      "id": "4de72a188c70457a",
+      "title": "※1月9日まで受付※【予約】[新品ボックス]DIVINE CROSS ディヴァインクロス ブースターパック 『LAST ORIGIN Vol.3』(1BOX=20パック) [再販/2702]",
+      "url": "https://www.c-labo-online.jp/product/430542",
+      "sourceName": "カードラボ 新作予約",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "lottery",
+        "newtcg"
+      ],
+      "intentTags": [
+        "予約",
+        "再販"
+      ],
+      "score": 86.1,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://www.c-labo-online.jp/product/430542",
+      "destLabel": "カードラボ",
+      "startsAt": null,
+      "deadline": "2027-01-09T14:59:00.000Z",
+      "applyVerified": true,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
+      "id": "19c4c3959c6149f8",
+      "title": "※1月9日まで受付※【予約】[新品ボックス]DIVINE CROSS ディヴァインクロス ブースターパック 『ギルティホール』(1BOX=20パック) [再販/2702]",
+      "url": "https://www.c-labo-online.jp/product/430541",
+      "sourceName": "カードラボ 新作予約",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "lottery",
+        "newtcg"
+      ],
+      "intentTags": [
+        "予約",
+        "再販"
+      ],
+      "score": 86.1,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://www.c-labo-online.jp/product/430541",
+      "destLabel": "カードラボ",
+      "startsAt": null,
+      "deadline": "2027-01-09T14:59:00.000Z",
+      "applyVerified": true,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
       "id": "e413ccc9751005b8",
       "title": "【予約】[新品ボックス]ホロビートカードゲーム 拡張パック第二弾 双重合身 ダブルオーバービート【HB-BP02】(1BOX=30パック) [2701/16]",
       "url": "https://www.c-labo-online.jp/product/425390",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -124,8 +223,8 @@
       ],
       "score": 86.1,
       "thumbnail": null,
-      "isRanked": true,
-      "rank": 1,
+      "isRanked": false,
+      "rank": null,
       "kind": "news",
       "tier": "shop",
       "destUrl": "https://www.c-labo-online.jp/product/425390",
@@ -140,44 +239,11 @@
       "otherShops": []
     },
     {
-      "id": "0e76935b9f45cca8",
-      "title": "【予約商品】 2027年1月16日発売 ホロビート HB-BP02 拡張パック第二弾 「双重合身」 1BOX（お1人様 6 BOXまで）",
-      "url": "https://pao-onlineshop.com/view/item/000000161556",
-      "sourceName": "通販のPAO 予約商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "lottery",
-        "newtcg"
-      ],
-      "intentTags": [
-        "予約",
-        "新弾"
-      ],
-      "score": 86.1,
-      "thumbnail": null,
-      "isRanked": true,
-      "rank": 2,
-      "kind": "news",
-      "tier": "shop",
-      "destUrl": "https://pao-onlineshop.com/view/item/000000161556",
-      "destLabel": "通販のPAO",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
       "id": "802280d3cb845f89",
       "title": "【抽選販売】ONE PIECEカードゲーム エクストラブースター EAST BLUE 【EB-06】",
       "url": "https://p-bandai.jp/item/item-1000262950",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -209,7 +275,7 @@
       "title": "【抽選販売】ドラゴンボールスーパーカードゲーム FW ブースターパック REACH THE GOD [FB12]【2027年1月発送分】",
       "url": "https://p-bandai.jp/item/item-1000262775",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -241,7 +307,7 @@
       "title": "【抽選販売】UNION ARENAブースターパック ウマ娘 プリティーダービー【UA59BT】",
       "url": "https://p-bandai.jp/item/item-1000262791",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -273,7 +339,7 @@
       "title": "【抽選販売】ONEPIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2[EB-05]【2次：2027年1月発送分】",
       "url": "https://p-bandai.jp/item/item-1000262943",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -301,75 +367,11 @@
       "otherShops": []
     },
     {
-      "id": "97ce1eba12188c90",
-      "title": "【抽選販売】ONE PIECEカードゲーム ブースターパック 決戦の刻【OP-16】【2027年1月発送分】",
-      "url": "https://p-bandai.jp/item/item-1000262353",
-      "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": false,
-      "summary": "",
-      "ips": [
-        "lottery",
-        "onepiece"
-      ],
-      "intentTags": [
-        "抽選"
-      ],
-      "score": 84.5,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "official",
-      "destUrl": "https://p-bandai.jp/item/item-1000262353",
-      "destLabel": "プレミアムバンダイ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "8d2dc92739703e3f",
-      "title": "【抽選販売】ONE PIECEカードゲーム ブースターパック 神の支配【OP-18】【2次:2027年1月発送分】",
-      "url": "https://p-bandai.jp/item/item-1000262408",
-      "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": false,
-      "summary": "",
-      "ips": [
-        "lottery",
-        "onepiece"
-      ],
-      "intentTags": [
-        "抽選"
-      ],
-      "score": 84.5,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "official",
-      "destUrl": "https://p-bandai.jp/item/item-1000262408",
-      "destLabel": "プレミアムバンダイ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
       "id": "a8a7f337c358c971",
       "title": "【予約販売】アイカツ！アンコー...",
       "url": "https://p-bandai.jp/item/item-1000263044",
       "sourceName": "プレミアムバンダイ 新着商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -401,7 +403,7 @@
       "title": "【予約販売】アイカツ！スタイル...",
       "url": "https://p-bandai.jp/item/item-1000263048",
       "sourceName": "プレミアムバンダイ 新着商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -450,7 +452,7 @@
       "title": "【予約販売】マグネットアイカツ...",
       "url": "https://p-bandai.jp/item/item-1000262417",
       "sourceName": "プレミアムバンダイ 締切間近",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -478,11 +480,43 @@
       "otherShops": []
     },
     {
+      "id": "fdb4baa82300f3f9",
+      "title": "【予約】[新品]ホロライブ hololive OFFICIAL CARD GAME ハイパフォーマンスデッキ 推し 響咲リオナ [2702/12]",
+      "url": "https://www.c-labo-online.jp/product/428214",
+      "sourceName": "カードラボ 新作予約",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "lottery",
+        "hololive"
+      ],
+      "intentTags": [
+        "予約"
+      ],
+      "score": 81.3,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://www.c-labo-online.jp/product/428214",
+      "destLabel": "カードラボ",
+      "startsAt": null,
+      "deadline": null,
+      "applyVerified": false,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
       "id": "6e88088df4d759f4",
       "title": "【予約】[新品]カードファイト!! ヴァンガード スペシャルシリーズ ぶっちぎりスタートデッキ 月導ヨル【VG-VL-SS02】 [2701/22]",
       "url": "https://www.c-labo-online.jp/product/427454",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -514,7 +548,7 @@
       "title": "【予約】[新品ボックス]バトルスピリッツ ブースターパック 焔皇の輪廻【27RBS01】(1BOX=18パック) [2704/17]",
       "url": "https://www.c-labo-online.jp/product/427452",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -546,7 +580,7 @@
       "title": "【予約】[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『あおぎり高校 Vol.2』(1BOX=10パック) [2703/12]",
       "url": "https://www.c-labo-online.jp/product/425286",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -578,7 +612,7 @@
       "title": "【予約】[新品ボックス]デジモンカードゲーム ブースターパック ABYSS OF X【BT-28】(1BOX=24パック) [2703/06]",
       "url": "https://www.c-labo-online.jp/product/422270",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -606,16 +640,16 @@
       "otherShops": []
     },
     {
-      "id": "f0ef092568f898aa",
-      "title": "【予約】[新品]ラブライブ！シリーズ オフィシャルカードゲーム スタートデッキ 『ラブライブ！ 蓮ノ空女学院スクールアイドルクラブ cheer』 [2705/01]",
-      "url": "https://www.c-labo-online.jp/product/429844",
+      "id": "e4c379c20ee87e68",
+      "title": "【予約】[新品]ホロライブ hololive OFFICIAL CARD GAME ハイパフォーマンスデッキ 推し 桃鈴ねね [2702/12]",
+      "url": "https://www.c-labo-online.jp/product/428213",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
         "lottery",
-        "newtcg"
+        "hololive"
       ],
       "intentTags": [
         "予約"
@@ -626,39 +660,7 @@
       "rank": null,
       "kind": "news",
       "tier": "shop",
-      "destUrl": "https://www.c-labo-online.jp/product/429844",
-      "destLabel": "カードラボ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "980fc021032c2d4c",
-      "title": "【予約】[新品ボックス]ラブライブ！シリーズ オフィシャルカードゲーム ブースターパック BRAND-NEW LIGHT(1BOX=10パック) [2705/22]",
-      "url": "https://www.c-labo-online.jp/product/429167",
-      "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "lottery",
-        "newtcg"
-      ],
-      "intentTags": [
-        "予約"
-      ],
-      "score": 81.3,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "shop",
-      "destUrl": "https://www.c-labo-online.jp/product/429167",
+      "destUrl": "https://www.c-labo-online.jp/product/428213",
       "destLabel": "カードラボ",
       "startsAt": null,
       "deadline": null,
@@ -674,7 +676,7 @@
       "title": "【予約】[新品ボックス]カードファイト!! ヴァンガード ブースターパック「魔導降臨」【VG-VL-BT01】(1BOX=16パック) [2702/05]",
       "url": "https://www.c-labo-online.jp/product/427453",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -706,7 +708,7 @@
       "title": "【予約】[新品ボックス]バトルスピリッツ ドリームブースター パワーオブリザレクション【26REB01】(1BOX=20パック) [2703/27]",
       "url": "https://www.c-labo-online.jp/product/422272",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -738,7 +740,7 @@
       "title": "【予約】[新品]バトルスピリッツ ドリームデッキ ３人の馬神【26RSD14】 [2703/27]",
       "url": "https://www.c-labo-online.jp/product/422271",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -770,7 +772,7 @@
       "title": "【予約】[新品]デジモンカードゲーム アドバンスデッキ ディアボロモン【ST-27】 [2703/06]",
       "url": "https://www.c-labo-online.jp/product/422269",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -802,7 +804,7 @@
       "title": "【予約】[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) [2702/26]",
       "url": "https://www.c-labo-online.jp/product/421983",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -834,7 +836,7 @@
       "title": "【予約】[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) [2701/15]",
       "url": "https://www.c-labo-online.jp/product/412836",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -866,7 +868,7 @@
       "title": "【予約】[新品ボックス]バトルスピリッツ ブースターパック 炎空の騎帝【26RBS04】(1BOX=18パック) [2701/23]",
       "url": "https://www.c-labo-online.jp/product/408617",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -898,7 +900,7 @@
       "title": "【予約】[新品ボックス]デジモンカードゲーム エクストラブースター MALEVOLENT VII【EX-14】(1BOX=24パック) [2701/23]",
       "url": "https://www.c-labo-online.jp/product/408616",
       "sourceName": "カードラボ 新作予約",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -930,7 +932,7 @@
       "title": "[新品ボックス]デュエル・マスターズTCG キャラプレミアムパック ドラゴン娘になりたくないっ！ 文化祭だョ！全員集合!!ドラ娘100％パック【DM26-EX3】(1BOX=14パック) [再販/2611]",
       "url": "https://www.c-labo-online.jp/product/415276",
       "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -962,7 +964,7 @@
       "title": "[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『東方Project 〜 Black and White Lotus Land.』(1BOX=10パック) [再販版/2612]",
       "url": "https://www.c-labo-online.jp/product/397664",
       "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -994,7 +996,7 @@
       "title": "[新品ボックス]カードファイト!! ヴァンガード Divinez ブースターパック 『幻真星戦』【VG-DZ-BT13】(1BOX=16パック) [再販/2606]",
       "url": "https://www.c-labo-online.jp/product/389049",
       "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1026,7 +1028,7 @@
       "title": "【BCGFest26-27】ガンダムカードゲーム プレミアムカードコレクション02 [EVX13]",
       "url": "https://p-bandai.jp/item/item-1000261449",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1056,7 +1058,7 @@
       "title": "【ハピクロ！】データカードダス...",
       "url": "https://p-bandai.jp/item/item-1000263081",
       "sourceName": "プレミアムバンダイ 新着商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1087,41 +1089,11 @@
       ]
     },
     {
-      "id": "48d8916990e87546",
-      "title": "デジモンカードゲーム ブースターパック IGNITION OF X【BT-27】",
-      "url": "https://p-bandai.jp/item/item-1000262351",
-      "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": false,
-      "summary": "",
-      "ips": [
-        "lottery",
-        "digimon"
-      ],
-      "intentTags": [],
-      "score": 64.5,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "official",
-      "destUrl": "https://p-bandai.jp/item/item-1000262351",
-      "destLabel": "プレミアムバンダイ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
       "id": "26a724aa9208661d",
       "title": "【BCGFest26-27】ドラゴンボールスーパーカードゲーム オフィシャルカードスリーブ Limited Edition 06 -ベジータ-",
       "url": "https://p-bandai.jp/item/item-1000261445",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1151,7 +1123,7 @@
       "title": "【BCGFest26-27】ドラゴンボールスーパーカードゲーム オフィシャルカードスリーブ Limited Edition 05 -ブロリー-",
       "url": "https://p-bandai.jp/item/item-1000261444",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1181,7 +1153,7 @@
       "title": "【BCGFest26-27】ドラゴンボールスーパーカードゲーム FW オフィシャルプレイマット&カードセット Limited Edition 02",
       "url": "https://p-bandai.jp/item/item-1000261443",
       "sourceName": "プレミアムバンダイ カードダス",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1211,7 +1183,7 @@
       "title": "LOVELETSアイカツ！2ndシーズン...",
       "url": "https://p-bandai.jp/item/item-1000257096",
       "sourceName": "プレミアムバンダイ 新着商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1237,11 +1209,101 @@
       "otherShops": []
     },
     {
-      "id": "0803fc81225af3b2",
+      "id": "5bd13dcac5cbc3f6",
+      "title": "デジモンカードゲーム ブースタ...",
+      "url": "https://p-bandai.jp/item/item-1000262351",
+      "sourceName": "プレミアムバンダイ 締切間近",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": false,
+      "summary": "",
+      "ips": [
+        "lottery",
+        "digimon"
+      ],
+      "intentTags": [],
+      "score": 64.5,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "official",
+      "destUrl": "https://p-bandai.jp/item/item-1000262351",
+      "destLabel": "プレミアムバンダイ",
+      "startsAt": null,
+      "deadline": null,
+      "applyVerified": false,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
+      "id": "dcc65c3489278796",
+      "title": "ONE PIECEカードゲーム ブースターパック 神の支配【OP18】",
+      "url": "https://books.rakuten.co.jp/rb/18812865",
+      "sourceName": "楽天ブックス 抽選販売",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "発売予定 2026年11月21日",
+      "ips": [
+        "lottery",
+        "onepiece"
+      ],
+      "intentTags": [],
+      "score": 63.8,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://books.rakuten.co.jp/rb/18812865",
+      "destLabel": "楽天ブックス",
+      "startsAt": null,
+      "deadline": null,
+      "applyVerified": false,
+      "applyStatusUnknown": true,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
+      "id": "e5af2e2aa1dc9a26",
+      "title": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+      "url": "https://books.rakuten.co.jp/rb/18771764",
+      "sourceName": "楽天ブックス 抽選販売",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "発売予定 2026年10月31日",
+      "ips": [
+        "lottery",
+        "onepiece"
+      ],
+      "intentTags": [],
+      "score": 63.8,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://books.rakuten.co.jp/rb/18771764",
+      "destLabel": "楽天ブックス",
+      "startsAt": null,
+      "deadline": null,
+      "applyVerified": false,
+      "applyStatusUnknown": true,
+      "destIsEntry": false,
+      "prefecture": "",
+      "deliveryType": "",
+      "otherShops": []
+    },
+    {
+      "id": "6963cb9e1f589ee2",
       "title": "30th CELEBRATION BOX",
-      "url": "https://x.com/chiba_labo/status/2136355194481045892",
+      "url": "https://shoplottery.e-starbox.com/lottery/entry?code=13KyB09oPE",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1255,20 +1317,16 @@
       "rank": null,
       "kind": "news",
       "tier": "shop",
-      "destUrl": "https://x.com/chiba_labo/status/2136355194481045892",
-      "destLabel": "カードラボ 千葉中央店",
+      "destUrl": "https://shoplottery.e-starbox.com/lottery/entry?code=13KyB09oPE",
+      "destLabel": "カードボックス 京都店",
       "startsAt": null,
-      "deadline": "2026-12-26T08:00:00.000Z",
+      "deadline": "2026-12-26T11:00:00.000Z",
       "applyVerified": false,
       "applyStatusUnknown": false,
       "destIsEntry": false,
-      "prefecture": "千葉県",
-      "deliveryType": "store",
+      "prefecture": "京都府",
+      "deliveryType": "all",
       "otherShops": [
-        {
-          "label": "カードボックス 京都店",
-          "url": "https://shoplottery.e-starbox.com/lottery/entry?code=13KyB09oPE"
-        },
         {
           "label": "カードショップ エイトマン通販部",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBc_04bWO_VdA5BiHnrg0lzModOmA8GNrLjg40yHcbuAUF2w/viewform"
@@ -1294,6 +1352,10 @@
           "url": "https://pokemon.fukufukutoreka.com/lottery/36"
         },
         {
+          "label": "カードラボ 甲府店",
+          "url": "https://x.com/kofu_labo/status/2136632192822604142"
+        },
+        {
           "label": "MINT GAMES 池袋店",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSc60X425Vdc-TgzZir0WtqzVQCIVs4Q4jiMWue2AnK9JRqJyg/viewform"
         },
@@ -1306,12 +1368,12 @@
           "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc"
         },
         {
-          "label": "ティアワン渋谷＆浜松",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform"
+          "label": "ブックオフ イオン桑名店",
+          "url": "https://x.com/bookoff_kuwana/status/2136628058236878884"
         },
         {
-          "label": "ゲームショップ プラスアルファ",
-          "url": "https://x.com/PLUS_ALPHA_ANMS/status/2136354942600491485"
+          "label": "MINT GAMES 心斎橋アメリカ村店",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfy_UjfdCdj-PTpAt3cgyBx5BK9UmDsPKTvadaFSrYj-9jBXQ/viewform"
         }
       ]
     },
@@ -1320,7 +1382,7 @@
       "title": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
       "url": "https://x.com/bomoazutoreka/status/2133040209738838475",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1350,7 +1412,7 @@
       "title": "30th CELEBRATION カードセット 9種セット",
       "url": "https://x.com/bomoazutoreka/status/2133040642360271048",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1380,7 +1442,7 @@
       "title": "インフェルノX",
       "url": "https://x.com/t_kinshi71624/status/2134600832041771092",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1411,11 +1473,71 @@
       ]
     },
     {
+      "id": "cf94d78a43a9fc57",
+      "title": "プレミアムデッキセット エーフィ・ブラッキー",
+      "url": "https://x.com/bookoff_kuwana/status/2136628057515729054",
+      "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "pokemon",
+        "lottery"
+      ],
+      "intentTags": [],
+      "score": 62,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://x.com/bookoff_kuwana/status/2136628057515729054",
+      "destLabel": "ブックオフ イオン桑名店",
+      "startsAt": null,
+      "deadline": "2026-12-29T14:59:00.000Z",
+      "applyVerified": false,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "三重県",
+      "deliveryType": "store",
+      "otherShops": []
+    },
+    {
+      "id": "d7c6529cd6e681e3",
+      "title": "カードセット 9種セット",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdK8hx6Kbj_zn1jDHPPpusEa4bVxoFuDi3V6i-HzIBsr74rEg/viewform",
+      "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
+      "publishedAtKnown": true,
+      "summary": "",
+      "ips": [
+        "pokemon",
+        "lottery"
+      ],
+      "intentTags": [],
+      "score": 62,
+      "thumbnail": null,
+      "isRanked": false,
+      "rank": null,
+      "kind": "news",
+      "tier": "shop",
+      "destUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdK8hx6Kbj_zn1jDHPPpusEa4bVxoFuDi3V6i-HzIBsr74rEg/viewform",
+      "destLabel": "MINT GAMES 心斎橋アメリカ村店",
+      "startsAt": null,
+      "deadline": "2026-12-30T01:59:00.000Z",
+      "applyVerified": false,
+      "applyStatusUnknown": false,
+      "destIsEntry": false,
+      "prefecture": "大阪府",
+      "deliveryType": "store",
+      "otherShops": []
+    },
+    {
       "id": "1ef6cf44a9824de5",
       "title": "MEGAドリームex",
       "url": "https://x.com/tsutayaizumo/status/2136265687161049251",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1445,7 +1567,7 @@
       "title": "ロストアビス",
       "url": "https://www.gangi.co.jp/blog/drawsale-736",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1475,7 +1597,7 @@
       "title": "1025匹のポケモンから選べる！君に決めた！ボスジャン",
       "url": "https://mobile.suntory.co.jp/cpn/softdrink/boss/20260428",
       "sourceName": "ポケカ抽選図鑑（抽選まとめ）",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1505,7 +1627,7 @@
       "title": "[新品ボックス]デュエル・マスターズTCG デュエマプレイス・コラボパック 「電脳対戦 -WAR OF PLAY'S-」【DM26-EX5】(1BOX=14パック) [2611/07]",
       "url": "https://www.c-labo-online.jp/product/426191",
       "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
@@ -1532,25 +1654,28 @@
       "otherShops": []
     },
     {
-      "id": "e5d7cfdd1d7847a2",
-      "title": "2026年12月18日発売 ホロライブカードゲーム ブースターパック「グローリー・エコー」 1BOX",
-      "url": "https://pao-onlineshop.com/view/item/000000162453",
-      "sourceName": "通販のPAO 予約商品",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "id": "5e91a9f7e97359d5",
+      "title": "[書籍]月刊 コロコロコミック 2026年 12月号 [『ホロビート』キラカード確定「コロコロ特別パック」＆『カードファイト!! ヴァンガード』限定キラカード「フォーミュライツ アダフ」] [2611/13]",
+      "url": "https://www.c-labo-online.jp/product/421973",
+      "sourceName": "カードラボ 新着",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": true,
       "summary": "",
       "ips": [
-        "hololive"
+        "newtcg",
+        "vanguard"
       ],
-      "intentTags": [],
-      "score": 55.8,
+      "intentTags": [
+        "コラボ"
+      ],
+      "score": 59.87,
       "thumbnail": null,
       "isRanked": false,
       "rank": null,
       "kind": "news",
       "tier": "shop",
-      "destUrl": "https://pao-onlineshop.com/view/item/000000162453",
-      "destLabel": "通販のPAO",
+      "destUrl": "https://www.c-labo-online.jp/product/421973",
+      "destLabel": "カードラボ",
       "startsAt": null,
       "deadline": null,
       "applyVerified": false,
@@ -1565,7 +1690,7 @@
       "title": "2027年1月より新シーズン！「プレインズウォーカー・シリーズ」（PWS）に参加してプロモカードをゲットしよう｜こちらマジック広報室！！",
       "url": "https://mtg-jp.com/reading/reading/kochima/0039946",
       "sourceName": "MTG日本公式",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
+      "publishedAt": "2026-12-26T09:41:34.328Z",
       "publishedAtKnown": false,
       "summary": "",
       "ips": [
@@ -1590,138 +1715,18 @@
       "otherShops": []
     },
     {
-      "id": "71a2f7a13c764ccd",
-      "title": "ドゥームズデイに備えよ！『マジック：ザ・ギャザリング | マーベル スーパー・ヒーローズ』統率者デッキ紹介｜いってつの「コマンダーのすすめ」",
-      "url": "https://mtg-jp.com/reading/reading/IttetuCommander/0039934",
-      "sourceName": "MTG日本公式",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": false,
-      "summary": "",
+      "id": "e7229ae6c7ec3616",
+      "title": "褐色の肌と豊満なボディが特徴のサイボーグメイドが降臨！『冥途武装』『ToLOVEる』『遊戯王』などのフィギュアが秋葉原で展示！",
+      "url": "https://hobby.dengeki.com/news/3283448",
+      "sourceName": "森川哲也",
+      "publishedAt": "2026-12-26T04:30:00.000Z",
+      "publishedAtKnown": true,
+      "summary": "『冥途武装』Ax（アックス）、『ToLOVEる』古手川唯、『遊戯王』ドラゴンメイド・ティルルなどのフィギュアが秋葉原で展示！ #冥途武装 #ToLOVEる",
       "ips": [
-        "mtg"
+        "yugioh"
       ],
       "intentTags": [],
-      "score": 54.13,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "official",
-      "tier": "official",
-      "destUrl": null,
-      "destLabel": null,
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "3faac473532132c6",
-      "title": "[新品ボックス]マジック：ザ・ギャザリング 『スター・トレック』 - コレクター・ブースター 日本語版(1BOX=12パック入り) [2611/13]",
-      "url": "https://www.c-labo-online.jp/product/418062",
-      "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "mtg"
-      ],
-      "intentTags": [],
-      "score": 53.63,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "shop",
-      "destUrl": "https://www.c-labo-online.jp/product/418062",
-      "destLabel": "カードラボ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "23a75b402e8a7dc3",
-      "title": "[新品ボックス]マジック：ザ・ギャザリング 『リアリティ・フラクチャー』 - プレイ・ブースター 日本語版(1BOX=30パック) [2610/02]",
-      "url": "https://www.c-labo-online.jp/product/409898",
-      "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "mtg"
-      ],
-      "intentTags": [],
-      "score": 53.63,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "shop",
-      "destUrl": "https://www.c-labo-online.jp/product/409898",
-      "destLabel": "カードラボ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "c45cf9541003568a",
-      "title": "[新品ボックス]デュエル・マスターズTCG 逆札篇 第1弾 逆転神VS切札竜【DM26-RP1】(1BOX=30パック) [2604/11]",
-      "url": "https://www.c-labo-online.jp/product/376085",
-      "sourceName": "カードラボ 新着",
-      "publishedAt": "2026-12-26T02:52:17.453Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "duelmasters"
-      ],
-      "intentTags": [],
-      "score": 51.75,
-      "thumbnail": null,
-      "isRanked": false,
-      "rank": null,
-      "kind": "news",
-      "tier": "shop",
-      "destUrl": "https://www.c-labo-online.jp/product/376085",
-      "destLabel": "カードラボ",
-      "startsAt": null,
-      "deadline": null,
-      "applyVerified": false,
-      "applyStatusUnknown": false,
-      "destIsEntry": false,
-      "prefecture": "",
-      "deliveryType": "",
-      "otherShops": []
-    },
-    {
-      "id": "c915df96c8be09c5",
-      "title": "【予約情報】遊戯王 魔導書の賢才バテルが付録の『遊☆戯☆王OCG STORES』8巻が予約開始！ : 遊戯とヴァンガード",
-      "url": "https://t.co/fiZqR1Vhxg",
-      "sourceName": "Howl.link",
-      "publishedAt": "2026-12-26T02:07:36.000Z",
-      "publishedAtKnown": true,
-      "summary": "",
-      "ips": [
-        "yugioh",
-        "vanguard",
-        "lottery"
-      ],
-      "intentTags": [
-        "予約"
-      ],
-      "score": 76.32,
+      "score": 45,
       "thumbnail": null,
       "isRanked": false,
       "rank": null,
