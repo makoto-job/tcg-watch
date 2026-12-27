@@ -266,7 +266,7 @@ export function profileSummaryText(profile) {
 
 /** カテゴリの並び順（config/shops.json の _categories のキーに合わせている） */
 const CATEGORY_ORDER = [
-  'maker', 'cardshop', 'toy', 'ec', 'kaden', 'cvs', 'anime', 'book', 'reuse', 'super',
+  'maker', 'cardshop', 'toy', 'ec', 'kaden', 'cvs', 'anime', 'event', 'book', 'reuse', 'super',
 ];
 
 /** カテゴリの既定表示名（config 側に _categories があればそちらを優先） */
@@ -278,6 +278,7 @@ export const DEFAULT_CATEGORY_LABELS = {
   kaden: '家電量販店',
   cvs: 'コンビニ・チケット系',
   anime: 'アニメ・キャラクターグッズ',
+  event: '入場券・電子チケット',
   book: '書店',
   reuse: '中古・リユース',
   super: 'スーパー・ディスカウント',
@@ -340,6 +341,10 @@ export function normalizeShopList(raw) {
         category: String(entry.category || 'other'),
         priority,
         url: safeShopUrl(entry.signupUrl) || safeShopUrl(entry.url) || `https://${domain}/`,
+        // 抽選の入口。会員登録（url）とは別の場所にある店が多い
+        entryUrl: safeShopUrl(entry.entryUrl),
+        entryLabel: String(entry.entryLabel || ''),
+        entryNote: String(entry.entryNote || ''),
         aliases: [...aliases],
         domains: [domain],
       });
@@ -352,6 +357,9 @@ export function normalizeShopList(raw) {
       existing.priority = priority;
       existing.id = domain;
       existing.domain = domain;
+      existing.entryUrl = safeShopUrl(entry.entryUrl);
+      existing.entryLabel = String(entry.entryLabel || '');
+      existing.entryNote = String(entry.entryNote || '');
       existing.url = safeShopUrl(entry.signupUrl) || safeShopUrl(entry.url) || `https://${domain}/`;
     }
   }

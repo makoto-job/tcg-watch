@@ -11,6 +11,7 @@ import { canonicalizeUrl, resolveUrl } from './resolve.js';
 import { fetchXItems } from './sources/xlists.js';
 import { fetchOfficialItems } from './sources/official.js';
 import { fetchShopItems } from './sources/shops.js';
+import { manualItems } from './sources/manual.js';
 
 /**
  * タイトル末尾の媒体名サフィックスを除去する。
@@ -335,6 +336,7 @@ export async function collectAll(config, opts = {}) {
     verbose = false,
     officialConfig = null,
     shopConfig = null,
+    manualConfig = null,
   } = opts || {};
 
   const ipsConfig = (config && config.ips) || {};
@@ -517,6 +519,11 @@ export async function collectAll(config, opts = {}) {
       collected.push({ ...it, _origin: 'shop', rawLink: it.url });
     }
     if (verbose) console.log(`[collect] 小売店 ${shopItems.length}件`);
+  }
+
+  // ── 公式ページで確認して手で載せた分 ──
+  for (const it of manualItems(manualConfig, { now })) {
+    collected.push({ ...it, _origin: 'shop', rawLink: it.url });
   }
 
   // URL重複排除（先に来たものを優先）

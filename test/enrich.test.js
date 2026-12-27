@@ -577,10 +577,14 @@ test('enrichItems: 記事URL自体がショップドメインならそれを des
   const out = await enrichItems(items, { shopsConfig: SHOPS, fetchImpl: fetchStub });
 
   // 応募先はURLから即決まる（外部の判定は不要）。
-  // ただし締切が未取得なので、そのために1回だけ取得しにいく。
+  // プレミアムバンダイの商品ページは中身が空で返るので、本文は取りに行かない。
   assert.equal(out[0].destUrl, 'https://p-bandai.jp/item/item-1000123456');
   assert.equal(out[0].destLabel, 'プレミアムバンダイ');
   assert.equal(out[0].tier, 'shop');
+  assert.equal(fetchStub.calls.length, 0);
+
+  // 本文を読める店なら、締切を調べるために1回だけ取得する
+  await enrichItems([makeItem({ url: 'https://www.c-labo-online.jp/product/1' })], { shopsConfig: SHOPS, fetchImpl: fetchStub });
   assert.equal(fetchStub.calls.length, 1, '締切抽出のための取得');
 });
 
@@ -618,7 +622,7 @@ test('enrichItems: オプション省略時は config/shops.json を読み込む
 /* ================================================================== */
 
 test('shops.json: 全エントリが domain / label / category / priority を持つ', () => {
-  const cats = new Set(['maker', 'cardshop', 'toy', 'ec', 'kaden', 'cvs', 'anime', 'book', 'reuse', 'super']);
+  const cats = new Set(['maker', 'cardshop', 'toy', 'ec', 'kaden', 'cvs', 'anime', 'event', 'book', 'reuse', 'super']);
   for (const s of SHOPS.shops) {
     assert.ok(s.domain && /^[a-z0-9.-]+\.[a-z]{2,}$/i.test(s.domain), `bad domain: ${s.domain}`);
     assert.ok(s.label && typeof s.label === 'string', `bad label: ${s.domain}`);

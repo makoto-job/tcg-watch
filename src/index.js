@@ -262,10 +262,20 @@ export async function main(argv = process.argv.slice(2)) {
   } catch (err) {
     console.warn(`[設定] config/shop-sources.json を読めませんでした（小売店監視をスキップ）: ${err.message}`);
   }
+  // 公式ページで確認して手で載せた抽選（機械取得できない店の分）
+  let manualConfig = null;
+  try {
+    const { readFile } = await import('node:fs/promises');
+    const url = new URL('../config/manual-items.json', import.meta.url);
+    manualConfig = JSON.parse(await readFile(url, 'utf8'));
+  } catch (err) {
+    console.warn(`[設定] config/manual-items.json を読めませんでした（手動分をスキップ）: ${err.message}`);
+  }
 
   const collected = await collectAll(config.sources, {
     officialConfig,
     shopConfig,
+    manualConfig,
     now,
     maxAgeHours: opts.maxAgeHours,
     verbose: opts.verbose,

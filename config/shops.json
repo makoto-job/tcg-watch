@@ -10,7 +10,8 @@
     "anime": "アニメ・キャラクターグッズ系",
     "book": "書店",
     "reuse": "中古・リユース",
-    "super": "スーパー・ディスカウント"
+    "super": "スーパー・ディスカウント",
+    "event": "入場券・電子チケット"
   },
   "shops": [
     {
@@ -23,8 +24,9 @@
         "プレミアムバンダイ",
         "プレミアム バンダイ"
       ],
-      "entryUrl": "https://p-bandai.jp/hobby/lotterysales/",
-      "entryLabel": "抽選販売の一覧"
+      "entryUrl": "https://p-bandai.jp/carddas/",
+      "entryLabel": "カードの販売・抽選",
+      "entryNote": "抽選の受付は約7日間"
     },
     {
       "domain": "pokemoncenter-online.com",
@@ -36,8 +38,9 @@
         "ポケモンセンターオンライン",
         "ポケモンセンター"
       ],
-      "entryUrl": "https://www.pokemoncenter-online.com/",
-      "entryLabel": "ポケセン公式通販"
+      "entryUrl": "https://www.pokemoncenter-online.com/lottery/apply.html",
+      "entryLabel": "抽選の応募ページ",
+      "entryNote": "抽選が無い期間もあります"
     },
     {
       "domain": "pokemon-card.com",
@@ -379,8 +382,9 @@
       "aliases": [
         "ヨドバシ"
       ],
-      "entryUrl": "https://limited.yodobashi.com/entry/shared",
-      "entryLabel": "抽選販売の受付"
+      "entryUrl": "https://limited.yodobashi.com/entry/shared/",
+      "entryLabel": "抽選販売の受付",
+      "entryNote": "受付は約24時間と短め。会員登録と購入履歴が必要とされています"
     },
     {
       "domain": "biccamera.com",
@@ -391,8 +395,9 @@
         "ビックカメラ",
         "ビック"
       ],
-      "entryUrl": "https://www.biccamera.com/",
-      "entryLabel": "ビックカメラ.com"
+      "entryUrl": "https://nyuka-now.com/archives/2459",
+      "entryLabel": "店頭抽選の告知まとめ（入荷Now）",
+      "entryNote": "カードの抽選は店頭レジのみ。通販サイトからは応募できません"
     },
     {
       "domain": "joshinweb.jp",
@@ -463,7 +468,10 @@
       "priority": 7,
       "aliases": [
         "コジマ"
-      ]
+      ],
+      "entryUrl": "https://www.kojima.net/shop/app/kojima_appli.html",
+      "entryLabel": "アプリの案内",
+      "entryNote": "抽選の応募はコジマアプリの中です"
     },
     {
       "domain": "7net.omni7.jp",
@@ -594,14 +602,17 @@
       ]
     },
     {
-      "domain": "shop.tsutaya.co.jp",
-      "label": "TSUTAYAオンライン",
+      "domain": "tsutaya.tsite.jp",
+      "label": "TSUTAYA",
       "category": "book",
       "priority": 6,
       "aliases": [
         "TSUTAYA",
         "蔦屋"
-      ]
+      ],
+      "entryUrl": "https://pokeca-navi.jp/lotteries/",
+      "entryLabel": "各店の抽選まとめ（ポケカ抽選図鑑）",
+      "entryNote": "抽選は店舗ごと。通販サイトは2025年10月に終了しました"
     },
     {
       "domain": "miraiyashoten.co.jp",
@@ -640,7 +651,10 @@
       "aliases": [
         "ブックオフ",
         "BOOKOFF"
-      ]
+      ],
+      "entryUrl": "https://pokeca-navi.jp/lotteries/",
+      "entryLabel": "各店の抽選まとめ（ポケカ抽選図鑑）",
+      "entryNote": "抽選は店舗ごと。通販サイトでは行っていません"
     },
     {
       "domain": "mandarake.co.jp",
@@ -659,7 +673,10 @@
       "aliases": [
         "ゲオ",
         "GEO"
-      ]
+      ],
+      "entryUrl": "https://draw.geo-online.co.jp/lottery/",
+      "entryLabel": "抽選販売の専用サイト",
+      "entryNote": "2026年12月21日から会員サービスが緊急メンテナンス中。応募できない場合があります"
     },
     {
       "domain": "aeon.com",
@@ -669,8 +686,9 @@
       "aliases": [
         "イオン"
       ],
-      "entryUrl": "https://aeonretail.com/",
-      "entryLabel": "イオンスタイルオンライン"
+      "entryUrl": "https://www.aeon.com/aeonapp/",
+      "entryLabel": "iAEONアプリの案内",
+      "entryNote": "地域によって応募方法が違います。北海道・九州などはアプリから"
     },
     {
       "domain": "donki.com",
@@ -727,7 +745,8 @@
         "イトーヨーカドーネット通販"
       ],
       "entryUrl": "https://iyec.itoyokado.co.jp/shop/e/eE4reslot/",
-      "entryLabel": "開催中の予約・抽選"
+      "entryLabel": "開催中の予約・抽選",
+      "entryNote": "店頭の抽選は別で、店内のQRコードから応募します"
     },
     {
       "domain": "aeonretail.com",
@@ -739,7 +758,121 @@
         "イオン"
       ],
       "entryUrl": "https://aeonretail.com/",
-      "entryLabel": "イオンスタイルオンライン"
+      "entryLabel": "イオンスタイルオンライン",
+      "entryNote": "抽選ページは毎回変わるため、トップから探してください"
+    },
+    {
+      "domain": "mugiwara-store.com",
+      "label": "麦わらストア",
+      "category": "anime",
+      "priority": 8,
+      "aliases": [
+        "麦わらストア"
+      ],
+      "entryUrl": "https://www.mugiwara-store.com/news/",
+      "entryLabel": "抽選のお知らせ",
+      "entryNote": "応募は店舗ごとにLivePocketから。会員登録を先に"
+    },
+    {
+      "domain": "jumpshop-benelic.com",
+      "label": "ジャンプショップ",
+      "category": "anime",
+      "priority": 6,
+      "aliases": [
+        "ジャンプショップ",
+        "JUMP SHOP"
+      ],
+      "entryUrl": "https://jumpshop-benelic.com/",
+      "entryLabel": "公式サイト",
+      "entryNote": "抽選は店舗ごと。いま開催中かは確認できていません"
+    },
+    {
+      "domain": "jumpcs.shueisha.co.jp",
+      "label": "ジャンプキャラクターズストア",
+      "category": "anime",
+      "priority": 6,
+      "aliases": [
+        "ジャンプキャラクターズストア"
+      ],
+      "entryUrl": "https://jumpcs.shueisha.co.jp/shop/c/c10074/?filtercode13=1",
+      "entryLabel": "カードゲーム売り場",
+      "entryNote": "抽選ではなく受注販売が中心です"
+    },
+    {
+      "domain": "shop.pokemon.co.jp",
+      "label": "ポケモンセンター（店舗）",
+      "category": "maker",
+      "priority": 9,
+      "aliases": [
+        "ポケモンセンタートウキョー",
+        "ポケモンセンター店舗"
+      ],
+      "entryUrl": "https://shop.pokemon.co.jp/ja/",
+      "entryLabel": "店舗一覧とお知らせ",
+      "entryNote": "カードの抽選は店ごとにLINEから応募します"
+    },
+    {
+      "domain": "iaeon.aeon-kyushu.info",
+      "label": "イオン九州",
+      "category": "super",
+      "priority": 6,
+      "aliases": [
+        "イオン九州"
+      ],
+      "entryUrl": "https://iaeon.aeon-kyushu.info/",
+      "entryLabel": "抽選のお知らせ",
+      "entryNote": "応募はiAEONアプリから"
+    },
+    {
+      "domain": "ec.aeontohoku.net",
+      "label": "イオン東北オンライン",
+      "category": "super",
+      "priority": 6,
+      "aliases": [
+        "イオン東北"
+      ],
+      "entryUrl": "https://ec.aeontohoku.net/marugoto/",
+      "entryLabel": "イオン東北オンライン",
+      "entryNote": "先着販売もあります。東北の店頭受取です"
+    },
+    {
+      "domain": "livepocket.jp",
+      "label": "LivePocket",
+      "category": "event",
+      "priority": 4,
+      "aliases": [
+        "LivePocket",
+        "ライヴポケット",
+        "ライブポケット"
+      ],
+      "entryUrl": "https://livepocket.jp/",
+      "entryLabel": "会員登録・応募",
+      "entryNote": "麦わらストアなど多くの店が抽選に使っています。先に会員登録を"
+    },
+    {
+      "domain": "pokepark-kanto.co.jp",
+      "label": "ポケパーク カントー",
+      "category": "event",
+      "priority": 4,
+      "aliases": [
+        "ポケパーク"
+      ],
+      "entryUrl": "https://www.pokepark-kanto.co.jp/ppark/ticketInfo/type/index",
+      "entryLabel": "チケット情報",
+      "entryNote": "入場券の抽選は毎月1〜12日に3か月先の分とされています"
+    },
+    {
+      "domain": "shibuyatsutaya.tsite.jp",
+      "label": "ポケモンカードラウンジ",
+      "category": "event",
+      "priority": 4,
+      "aliases": [
+        "ポケモンカードラウンジ",
+        "ポケカラウンジ"
+      ],
+      "entryUrl": "https://shibuyatsutaya.tsite.jp/article/2235.html",
+      "entryLabel": "席の予約案内",
+      "entryNote": "席は予約制です"
     }
   ],
   "blockedDomains": [

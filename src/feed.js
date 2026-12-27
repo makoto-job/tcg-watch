@@ -16,6 +16,9 @@ import { isTruncatedTitle } from './enrich.js';
 /** feed.json のスキーマバージョン */
 export const FEED_VERSION = 1;
 
+/** 受付開始がこの期間内なら、一覧から押し出さない */
+export const SOON_START_MS = 7 * 24 * 3600 * 1000;
+
 /** 1商品に持たせる「ほかの店」の上限 */
 export const MAX_OTHER_SHOPS = 24;
 
@@ -465,10 +468,14 @@ export function buildFeedJson({ ranked = [], top = [], tweetUrl = null, now = ne
   const bySource = new Map();
   const openNow = merged
     .filter((it) => {
+      if (!it.destUrl) return false;
       const dl = Date.parse(it.deadline);
-      return Number.isFinite(dl) && dl > nowMs && it.destUrl;
+      if (Number.isFinite(dl)) return dl > nowMs;
+      // 締切の無い先着販売でも、もうすぐ始まるものは逃せないので残す
+      const st = Date.parse(it.startsAt);
+      return Number.isFinite(st) && st > nowMs && st - nowMs <= SOON_START_MS;
     })
-    .sort((a, b) => (Date.parse(a.deadline) || 0) - (Date.parse(b.deadline) || 0))
+    .sort((a, b) => (Date.parse(a.deadline || a.startsAt) || 0) - (Date.parse(b.deadline || b.startsAt) || 0))
     .filter((it) => {
       const key = it.sourceName || '';
       const n = bySource.get(key) || 0;

@@ -1,0 +1,49 @@
+{
+  "_comment": "機械取得できない店の抽選を、公式ページを開いて確認したうえで載せる枠。url（公式の根拠）・checkedAt（確認日）・until（消す時刻。省略時は deadline）が必須。二次情報だけのものは入れない。",
+  "items": [
+    {
+      "title": "【抽選】イオン九州 遊戯王OCG PRIDE AND SOUL 1BOX",
+      "url": "https://iaeon.aeon-kyushu.info/topics/archives/3741",
+      "destLabel": "イオン九州",
+      "sourceName": "イオン九州 公式",
+      "ips": [
+        "yugioh",
+        "lottery"
+      ],
+      "startsAt": "2026-12-26T00:00:00+09:00",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "applyVerified": true,
+      "checkedAt": "2026-12-27T13:00:00+09:00",
+      "summary": "応募はiAEONアプリから。"
+    },
+    {
+      "title": "【抽選】イオン九州 ドラゴンボールスーパーカードゲーム FW STORY BOOSTER 02 1BOX",
+      "url": "https://iaeon.aeon-kyushu.info/topics/archives/3720",
+      "destLabel": "イオン九州",
+      "sourceName": "イオン九州 公式",
+      "ips": [
+        "dragonball",
+        "lottery"
+      ],
+      "startsAt": "2026-12-19T00:00:00+09:00",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "applyVerified": true,
+      "checkedAt": "2026-12-27T13:00:00+09:00",
+      "summary": "応募はiAEONアプリから。"
+    },
+    {
+      "title": "【先着・抽選ではありません】イオン東北オンライン ポケモンカードゲーム 30th CELEBRATION BOX",
+      "url": "https://ec.aeontohoku.net/marugoto/pokemon_30thbox/eventtop?eid=0316",
+      "destLabel": "イオン東北オンライン",
+      "sourceName": "イオン東北オンライン 公式",
+      "ips": [
+        "pokemon"
+      ],
+      "startsAt": "2027-01-01T10:00:00+09:00",
+      "until": "2027-01-02T00:00:00+09:00",
+      "applyStatusUnknown": true,
+      "checkedAt": "2026-12-27T13:00:00+09:00",
+      "summary": "先着販売。会員限定で、東北の店頭受取のみ。"
+    }
+  ]
+}

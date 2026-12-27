@@ -2024,6 +2024,26 @@ function buildShopRow(shop) {
     a.setAttribute('aria-label', `${shop.label}のサイトを新しいタブで開く`);
     row.appendChild(a);
   }
+
+  // 抽選の入口。機械で一覧を読めない店でも、応募場所までは案内する。
+  if (shop.entryUrl) {
+    const entry = document.createElement('p');
+    entry.className = 'shop__entry';
+    const link = document.createElement('a');
+    link.href = shop.entryUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = `抽選の入口: ${shop.entryLabel || '開く'} ↗`;
+    link.setAttribute('aria-label', `${shop.label}の抽選の入口（${shop.entryLabel}）を新しいタブで開く`);
+    entry.appendChild(link);
+    if (shop.entryNote) {
+      const note = document.createElement('span');
+      note.className = 'shop__note';
+      note.textContent = shop.entryNote;
+      entry.appendChild(note);
+    }
+    row.appendChild(entry);
+  }
   return row;
 }
 

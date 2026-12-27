@@ -89,7 +89,8 @@ export function cleanTitle(raw) {
   const decoded = decodeDisplayText(once);
   // 復号で現れたタグをもう一度剥がす（&lt;br&gt; のような二重エスケープ対策）
   const twice = decoded === once ? decoded : stripTags(decoded);
-  return twice.replace(/[\s　]+/g, ' ').trim();
+  // ゼロ幅文字は見えないまま検索や照合を壊すので取り除く
+  return twice.replace(/[\u200B-\u200D\uFEFF]/g, '').replace(/[\s　]+/g, ' ').trim();
 }
 
 /**
@@ -203,7 +204,8 @@ export function parseNewsList(html, siteConfig) {
     deadlineRe.lastIndex = 0;
     const m = deadlineRe.exec(String(fragment));
     if (!m) return '';
-    const raw = (m[1] || m[0]).trim();
+    // &nbsp; が残っていると時刻を読み落とし、12:00締切が23:59になる
+    const raw = (m[1] || m[0]).replace(/&nbsp;|&#160;|\u00a0/g, ' ').trim();
     // 日本時間として解釈する。2つの書き方に対応:
     //   「2026/09/06 23:59:59」   プレミアムバンダイの TimerEnd
     //   「2026年9月27日 23時59分」 トレコロ等の応募期限

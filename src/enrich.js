@@ -891,7 +891,10 @@ export function extractSchedule(text, { now = new Date() } = {}) {
       const startsAt = tokenToIsoBeforeDeadline(a, deadline);
       if (!startsAt) continue;
 
-      const explicitness = (a.h !== null ? 1 : 0) + (b.h !== null ? 1 : 0);
+      // 「受付期間」と見出しの付いた期間を最優先する。
+      // 時刻の詳しさだけで選ぶと、当選後の「販売時間 11:00〜19:00」を応募期間と取り違える。
+      const labelled = APPLY_PERIOD_LABEL_RE.test(before);
+      const explicitness = (labelled ? 10 : 0) + (a.h !== null ? 1 : 0) + (b.h !== null ? 1 : 0);
       if (!bestRange || explicitness > bestRange.explicitness) {
         bestRange = { startsAt, deadline, explicitness };
       }
@@ -935,6 +938,26 @@ export function extractSchedule(text, { now = new Date() } = {}) {
 /* ================================================================== */
 /* enrichItems                                                         */
 /* ================================================================== */
+
+/** 直前が「受付期間：」「応募期間」等の見出しか */
+const APPLY_PERIOD_LABEL_RE = /(?:受け?付け?|応募|申し?込み?|エントリー)(?:受け?付け?)?期間[\s:：【\[]*$/;
+
+/**
+ * 本文を取りに行かないサイト。
+ *   livepocket.jp        … 利用規約が自動化した手段での利用を禁じている
+ *   p-bandai.jp / books.rakuten.co.jp … 商品ページは中身が空で返るため、取得枠の無駄になる
+ * リンクとして案内するのは問題ない。
+ */
+const NO_FETCH_HOSTS = ['livepocket.jp', 'p-bandai.jp', 'books.rakuten.co.jp'];
+
+function isNoFetchUrl(url) {
+  try {
+    const host = new URL(url).hostname;
+    return NO_FETCH_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+  } catch {
+    return true;
+  }
+}
 
 /** 抽選・予約系かどうかの判定に使う語 */
 const TARGET_RE = /(抽選|予約|受付|応募|受注|lottery|preorder|pre-order)/i;
@@ -1068,7 +1091,9 @@ export async function enrichItems(items, opts = {}) {
     // 小売店由来のアイテムは最初から応募先を持っているが、
     // 「いつまでに応募すればよいか」はページを見ないと分からないため。
     if (item.destUrl && item.deadline) continue;
-    if (!item.url) continue;
+    if (!item.url || isNoFetchUrl(item.url)) continue;
+    // 手で確認して載せた分は、確認した内容を機械で上書きしない
+    if (item.sourceId === 'manual') continue;
     targets.push(item);
   }
 
@@ -1145,6 +1170,8 @@ export async function enrichItems(items, opts = {}) {
         // 告知文から受付期間を読み取れた場合だけ「確認済み」とする。
         // 店の商品一覧の日付は受付期間とは限らないため信用しない。
         if (sched.startsAt || sched.deadline) item.applyVerified = true;
+        // 締切まで読めたなら、受付中かどうかはアプリ側で判断できる
+        if (sched.deadline) item.applyStatusUnknown = false;
       } else if (verbose) {
         console.warn(`[enrich] 本文領域を特定できず締切抽出をスキップ: ${item.url}`);
       }
