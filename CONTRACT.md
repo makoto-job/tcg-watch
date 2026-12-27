@@ -158,6 +158,9 @@ export async function savePosted(store)            // 30日より古いエント
  *   true のとき、その抽選はすでに終了している可能性がある。
  *   例: 楽天ブックスの抽選APIは lucky_draw_flg しか持たず、終了済みも返し続ける。
  *   **表示側はこれが true の項目に「受付状況 未確認」を必ず出すこと。**
+ * @property {Array<{label,url,startsAt,deadline,applyVerified,applyStatusUnknown,prefecture,deliveryType}>} otherShops
+ *   同じ商品を扱うほかの店（最大24）。代表の締切が過ぎたら、アプリ（app/offers.js）が
+ *   ここから次に締切が近い店へ切り替える。deadline を省くと切り替えられない。
  * @property {string} summary       // 最大200字
  * @property {string[]} ips
  * @property {string[]} intentTags  // ['抽選','予約'] など

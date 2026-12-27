@@ -744,6 +744,9 @@ function jstToMs(y, mo, d, h, mi) {
   return Date.UTC(y, mo - 1, day, hour - JST_OFFSET_HOURS, mi, 0, 0);
 }
 
+/** 年の無い日付を翌年と解釈してよい上限（約半年） */
+const MAX_INFERRED_AHEAD_MS = 183 * 24 * 3600 * 1000;
+
 /** now の JST 年 */
 function jstYear(now) {
   const shifted = new Date(now.getTime() + JST_OFFSET_HOURS * 3600 * 1000);
@@ -770,7 +773,12 @@ function tokenToIso(tok, role, anchorMs, now) {
   for (const y of [baseYear, baseYear + 1]) {
     const ms = jstToMs(y, tok.mo, tok.d, h, mi);
     if (ms === null) continue;
-    if (ms >= anchorMs) return new Date(ms).toISOString();
+    if (ms < anchorMs) continue;
+    // 半年より先になるのは、年をまたいだのではなく「もう過ぎた日付」を読んでいるとき。
+    // 例: 12/27に見た「12月12日まで受付」を2027年12月12日と解釈し、
+    // 終わった予約を「応募できる」と公開していた。分からないものは出さない。
+    if (ms - anchorMs > MAX_INFERRED_AHEAD_MS) return null;
+    return new Date(ms).toISOString();
   }
   // どの年でも anchor 以降にならない（= 2月30日など不正日付）
   const fallback = jstToMs(baseYear + 1, tok.mo, tok.d, h, mi);

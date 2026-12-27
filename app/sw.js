@@ -5,7 +5,7 @@
    - その他       : network-first（失敗時キャッシュ）
    ========================================================================== */
 
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE_NAME = `tcg-watch-${VERSION}`;
 const RUNTIME_CACHE = `tcg-watch-runtime-${VERSION}`;
 
@@ -18,6 +18,7 @@ const APP_SHELL = [
   './config.js',
   './crypto.js',
   './profile.js',
+  './offers.js',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',

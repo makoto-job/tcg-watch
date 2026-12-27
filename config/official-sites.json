@@ -214,11 +214,34 @@
       "itemPattern": "<div class=\"article_area\">([\\s\\S]*?)<!-- / article_area -->",
       "linkPattern": "<p class=\"article_title\"><a href=\"([^\"]+)\"",
       "titlePattern": "<p class=\"article_title\"><a[^>]*>([\\s\\S]*?)</a>",
-      "note": "【カタログ型】このURLは「新着」ではなく商品一覧。終了済みの抽選がそのまま並び続ける。2026-09-11 実測: 20件中、発売日7月中旬2件・7月下旬5件が終了済みのまま掲載されていた。アイコンの alt に 抽選販売/予約終了/在庫無し が入るが、★抽選の受付終了を示すアイコンは無い★ （GD05は7月に終了済みだが 抽選販売 アイコンのまま）。したがってアイコンだけでは受付中か判別できない。商品ページ側は Akamai のbot対策で中身が空のシェルしか返らず、TimerEnd も読めない（deadlinePattern は事実上不発）。各商品に日付は無いが「発売日：7月下旬」がHTMLコメントとして残っているので、releasePattern で拾い maxReleaseAgeDays=21 で古いものを落としている。コメントアウトされた値に頼るのは脆いが、これ以外に古さを知る手段が無い。この一覧が構造変更でコメントを消したら releasePattern が不発になり、publishedAtKnown=false のまま古い商品が残るので、定期的に確認すること。",
+      "note": "【カタログ型】このURLは「新着」ではなく商品一覧。終了済みの抽選がそのまま並び続ける。2026-09-11 実測: 20件中、発売日7月中旬2件・7月下旬5件が終了済みのまま掲載されていた。アイコンの alt に 抽選販売/予約終了/在庫無し が入るが、★抽選の受付終了を示すアイコンは無い★ （GD05は7月に終了済みだが 抽選販売 アイコンのまま）。したがってアイコンだけでは受付中か判別できない。商品ページ側は Akamai のbot対策で中身が空のシェルしか返らず、TimerEnd も読めない（deadlinePattern は事実上不発）。各商品に日付は無いが「発売日：7月下旬」がHTMLコメントとして残っているので、releasePattern で拾い maxReleaseAgeDays=21 で古いものを落としている。コメントアウトされた値に頼るのは脆いが、これ以外に古さを知る手段が無い。この一覧が構造変更でコメントを消したら releasePattern が不発になり、publishedAtKnown=false のまま古い商品が残るので、定期的に確認すること。 【2026-12-27 訂正】「発売日：」欄は商品の発売日ではなく販売（抽選）の開始時期だった。受付は約7日なので maxReleaseAgeDays=21 では終了後2週間出し続ける。実際に EB-06(12/21締切) / EB-05 2次(12/20) / FB12(12/17) / UA59BT(12/16) の4件を終了後も公開していた。抽選販売は titleExclude で外し、開始日が年つきで載る p-bandai-carddas-news に一本化した。ここでは抽選以外だけを拾う。",
       "deadlinePattern": "TimerEnd\"\\s+value=\"([^\"]+)\"",
       "releasePattern": "<p class=\"release\">\\s*発売日：([^<]+)</p>",
       "maxReleaseAgeDays": 21,
-      "stockExcludePattern": "alt=\"(?:予約終了|販売終了|在庫無し|受付終了)\""
+      "stockExcludePattern": "alt=\"(?:予約終了|販売終了|在庫無し|受付終了)\"",
+      "titleExclude": "抽選販売"
+    },
+    {
+      "id": "p-bandai-carddas-news",
+      "name": "プレミアムバンダイ カードダス 抽選開始のお知らせ",
+      "destLabel": "プレミアムバンダイ",
+      "url": "https://p-bandai.jp/carddas/news-list-0/",
+      "baseUrl": "https://p-bandai.jp",
+      "ips": [
+        "lottery"
+      ],
+      "weight": 1.45,
+      "enabled": true,
+      "type": "html",
+      "charset": "shift_jis",
+      "itemPattern": "<!--article-->\\s*<div class=\"article\">([\\s\\S]*?)<!--/article-->",
+      "linkPattern": "<a href=\"([^\"]+)\"",
+      "titlePattern": "<a [^>]*>【\\d{4}年\\d{1,2}月\\d{1,2}日】\\s*[｢「]?([\\s\\S]*?)[｣」]?(?:が|の)?(?:抽選販売|予約)開始",
+      "datePattern": "【(\\d{4})年(\\d{1,2})月(\\d{1,2})日】",
+      "titleFilter": "抽選販売",
+      "note": "【official-sites.json 用の案】抽選開始日が年つきで載る唯一の一覧。確認できた5件の受付は全て「開始日〜6日後23時」なので、既存の maxAgeHours=168 で受付終了とほぼ同時に落ちる（開始日0時+168h。終了後の残りは約1時間）。受付が7日を超える抽選は早く落ちる。締切はこのページに無いので deadline には入れない。0件は正常。 expectEmpty:true の理由: 直近7日に始まった抽選が無い期間は、日付の制限で全件が落ちるため。",
+      "expectEmpty": true,
+      "applyStatusUnknown": true
     },
     {
       "id": "p-bandai-new",
@@ -342,11 +365,11 @@
       "enabled": true,
       "type": "html",
       "charset": "utf-8",
-      "itemPattern": "<li >(\\s*<a href=\"[^\"]+\"[\\s\\S]*?)</li>",
+      "itemPattern": "<li (?:class=\"[^\"]*\")?\\s*>(\\s*<a href=\"[^\"]+\"[\\s\\S]*?)</li>",
       "linkPattern": "href=\"([^\"]+)\"",
       "titlePattern": "<p class=\"text\">([\\s\\S]*?)</p>",
       "datePattern": "<time>\\s*(\\d{4})\\.(\\d{1,2})\\.(\\d{1,2})",
-      "note": "ホロライブOCG（ホロカ）専用の公式サイト。既存の hololive-news は hololivepro.com のプロダクション全体RSSでカードゲーム以外が大半なので、カード専用のこちらを足した。WordPressだが /feed/ は <item> 0件（デュエマ公式と同じ、投稿がフィードに載らない設定）なのでHTMLを剥がす。1件は <li ><a href=\"…\"><time>2026.08.25</time>…<p class=\"text\">タイトル</p></a></li>。一覧は8件前後と少ない。robots.txt は /wp-admin/ のみ Disallow で /news/ は許可。"
+      "note": "ホロライブOCG（ホロカ）専用の公式サイト。既存の hololive-news は hololivepro.com のプロダクション全体RSSでカードゲーム以外が大半なので、カード専用のこちらを足した。WordPressだが /feed/ は <item> 0件（デュエマ公式と同じ、投稿がフィードに載らない設定）なのでHTMLを剥がす。1件は <li ><a href=\"…\"><time>2026.08.25</time>…<p class=\"text\">タイトル</p></a></li>。一覧は8件前後と少ない。robots.txt は /wp-admin/ のみ Disallow で /news/ は許可。 【2026-12-27】先頭の li だけ class が付くため最新1件を取りこぼしていた。class を許す形に修正（実HTMLで8件）。"
     },
     {
       "id": "naruto-cardgame-official",
@@ -360,11 +383,11 @@
       "enabled": true,
       "type": "html",
       "charset": "utf-8",
-      "itemPattern": "<li class=\"newsListItem[^\"]*\">([\\s\\S]*?)</li>",
+      "itemPattern": "<li class=\"newsListItem[^\"]*\"[^>]*>([\\s\\S]*?)</li>",
       "linkPattern": "href=\"([^\"]+)\"",
       "titlePattern": "<dt class=\"cardTitle\">([\\s\\S]*?)</dt>",
       "datePattern": "<time class=\"date\" datetime=\"(\\d{4})-(\\d{1,2})-(\\d{1,2})\"",
-      "note": "バンダイの新作TCG『NARUTOカードゲーム』。carddass.com の BANDAI CARD GAMES ポータル（https://www.carddass.com/bcg/jp/）のタイトル一覧から発見した。まさに『第1弾がこれから出る新規タイトル』で、当botが拾いたかった対象そのもの。/jp/news/ は /jp/news/article-list.php にリダイレクトされる（curl -L で追える）。1件は <li class=\"newsListItem card\"><a class=\"cardBox\" href=\"…\"><dt class=\"cardTitle\">タイトル</dt>…<time class=\"date\" datetime=\"2026-07-29\">…</time></li>。2026-09時点で記事4件と少なく、maxAgeHours内は0件になることが多い（0件warnは異常ではない）。robots.txt は404＝制限なし。"
+      "note": "バンダイの新作TCG『NARUTOカードゲーム』。carddass.com の BANDAI CARD GAMES ポータル（https://www.carddass.com/bcg/jp/）のタイトル一覧から発見した。まさに『第1弾がこれから出る新規タイトル』で、当botが拾いたかった対象そのもの。/jp/news/ は /jp/news/article-list.php にリダイレクトされる（curl -L で追える）。1件は <li class=\"newsListItem card\"><a class=\"cardBox\" href=\"…\"><dt class=\"cardTitle\">タイトル</dt>…<time class=\"date\" datetime=\"2026-07-29\">…</time></li>。2026-09時点で記事4件と少なく、maxAgeHours内は0件になることが多い（0件warnは異常ではない）。robots.txt は404＝制限なし。 【2026-12-27】li に属性が増えて旧パターンは0件になっていた。属性を許す形に修正（実HTMLで19件）。"
     }
   ]
 }

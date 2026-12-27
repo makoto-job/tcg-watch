@@ -17,9 +17,9 @@ on:
     # JST 12:00 = UTC 03:00 に投稿
     - cron: '0 3 * * *'
     # feed.json のみ更新。JST 08:00-24:00（UTC 23:00-14:59）は30分ごと
-    - cron: '*/30 23,0-14 * * *'
+    - cron: '7,37 23,0-14 * * *'
     # 深夜帯（JST 00:00-08:00 = UTC 15:00-22:59）は1時間ごと
-    - cron: '0 15-22 * * *'
+    - cron: '17 15-22 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -69,7 +69,14 @@ jobs:
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-        run: node src/index.js --post --verbose
+        run: |
+          # 鍵が未登録の間は投稿だけを見送り、フィード更新に進む（毎日の失敗通知を止める）
+          if [ -z "$X_API_KEY" ] || [ -z "$X_API_SECRET" ] || [ -z "$X_ACCESS_TOKEN" ] || [ -z "$X_ACCESS_TOKEN_SECRET" ]; then
+            echo "::notice::Xの鍵が未登録のため、投稿せずフィードだけ更新します。"
+            node src/index.js --dry-run --no-post --verbose
+            exit 0
+          fi
+          node src/index.js --post --verbose
 
       - name: 投稿に失敗した場合はフィードだけ更新
         if: always() && steps.post.outcome != 'success'
@@ -102,8 +109,8 @@ jobs:
   # ───────────────────────────────────────────────
   feed:
     if: >-
-      github.event.schedule == '*/30 23,0-14 * * *' ||
-      github.event.schedule == '0 15-22 * * *' ||
+      github.event.schedule == '7,37 23,0-14 * * *' ||
+      github.event.schedule == '17 15-22 * * *' ||
       (github.event_name == 'workflow_dispatch' && inputs.mode == 'feed')
     runs-on: ubuntu-latest
     steps:

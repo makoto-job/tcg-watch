@@ -47,6 +47,7 @@ import {
   normalizePref,
 } from './profile.js';
 
+import { currentOffer } from './offers.js';
 import { encryptJson, decryptJson, isEncryptedBackup } from './crypto.js';
 
 /* ---------------------------------------------------------------
@@ -457,32 +458,44 @@ function buildApplyButton(item) {
   arrow.textContent = '→';
   a.appendChild(arrow);
 
-  // 同じ商品を他の店でも応募できる場合は、その数を示す。
-  // 抽選は応募する店を増やすほど当たるので、ここは価値のある情報。
-  const others = Array.isArray(item.otherShops) ? item.otherShops.filter((o) => safeUrl(o.url)) : [];
-  if (others.length) {
-    const more = document.createElement('details');
-    more.className = 'others';
-    const sum = document.createElement('summary');
-    sum.textContent = `ほか${others.length}店でも応募できます`;
-    more.appendChild(sum);
-    const ul = document.createElement('ul');
-    ul.className = 'others__list';
-    for (const o of others) {
-      const li = document.createElement('li');
-      const link = document.createElement('a');
-      link.href = safeUrl(o.url);
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.textContent = o.label;
-      link.setAttribute('aria-label', `${item.title || ''} — ${o.label}の応募ページを開く`);
-      li.appendChild(link);
-      ul.appendChild(li);
-    }
-    more.appendChild(ul);
-    a.after(more);
-  }
   return a;
+}
+
+/**
+ * 「ほか◯店」の折りたたみ。応募は店を増やすほど当たるので、ここは価値のある情報。
+ * 以前は応募ボタンの直後に差し込もうとしていたが、その時点でボタンがまだ
+ * 画面に入っていないため、一度も表示されていなかった。呼び出し側で追加する。
+ */
+function buildOtherShops(item) {
+  const others = Array.isArray(item.otherShops) ? item.otherShops.filter((o) => safeUrl(o.url)) : [];
+  if (!others.length) return null;
+  const more = document.createElement('details');
+  more.className = 'others';
+  const sum = document.createElement('summary');
+  // 受付中と確認できていない店も含むので「応募できます」とは言い切らない
+  sum.textContent = `ほか${others.length}店でも扱っています`;
+  more.appendChild(sum);
+  const ul = document.createElement('ul');
+  ul.className = 'others__list';
+  for (const o of others) {
+    const li = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = safeUrl(o.url);
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = o.label;
+    link.setAttribute('aria-label', `${item.title || ''} — ${o.label}のページを開く`);
+    li.appendChild(link);
+    const notes = [];
+    const starts = Date.parse(o.startsAt);
+    if (Number.isFinite(starts) && starts > Date.now()) notes.push(`${formatShortDateTime(o.startsAt)} 受付開始`);
+    if (o.deadline) notes.push(`${formatShortDateTime(o.deadline)} 締切`);
+    if (o.prefecture && o.prefecture !== '全国') notes.push(o.prefecture);
+    if (notes.length) li.append(` ${notes.join('・')}`);
+    ul.appendChild(li);
+  }
+  more.appendChild(ul);
+  return more;
 }
 
 /** 「記事を読む」副リンク（ニュース自体も価値があるので必ず残す） */
@@ -659,6 +672,8 @@ function showSkeleton(on) {
    --------------------------------------------------------------- */
 
 function renderAll() {
+  // 締切を過ぎた店が代表なら、まだ応募できる店へ切り替えてから描く
+  if (state.feed) state.items = state.feed.items.map((i) => currentOffer(i));
   renderHeader();
   renderWarn();
   renderApply();
@@ -701,7 +716,7 @@ function renderFooter() {
 /* ---------- ランキング ---------- */
 function renderRanking() {
   const ranking = state.feed && state.feed.ranking;
-  const top = ranking ? ranking.top.slice(0, 3) : [];
+  const top = ranking ? ranking.top.slice(0, 3).map((i) => currentOffer(i)) : [];
 
   if (!top.length) {
     el.secRanking.hidden = true;
@@ -779,6 +794,8 @@ function buildRankCard(item, rank) {
     const read = buildReadMore(item);
     if (read) cta.appendChild(read);
     card.appendChild(cta);
+    const others = buildOtherShops(item);
+    if (others) card.appendChild(others);
   }
 
   attachCardTap(card, item);
@@ -788,7 +805,7 @@ function buildRankCard(item, rank) {
 /** カードのどこをタップしても主リンク（応募ページ or 記事）を開く */
 function attachCardTap(root, item) {
   root.addEventListener('click', (ev) => {
-    if (ev.target.closest('a, button')) return;
+    if (ev.target.closest('a, button, details')) return;
     const url = primaryUrl(item);
     if (url) openExternal(url);
   });
@@ -979,7 +996,7 @@ function applicableItems() {
   const now = new Date();
   const seen = new Set();
   const out = [];
-  const ranked = (state.feed && state.feed.ranking && state.feed.ranking.top) || [];
+  const ranked = ((state.feed && state.feed.ranking && state.feed.ranking.top) || []).map((i) => currentOffer(i));
   for (const item of [...ranked, ...state.items]) {
     if (!item || typeof item !== 'object') continue;
     if (!isApplyOpen(item, now)) continue;
@@ -1236,6 +1253,8 @@ function buildCard(item) {
     const read = buildReadMore(item);
     if (read) cta.appendChild(read);
     article.appendChild(cta);
+    const others = buildOtherShops(item);
+    if (others) article.appendChild(others);
   }
 
   const foot = document.createElement('div');

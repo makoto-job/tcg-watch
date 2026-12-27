@@ -22,7 +22,7 @@ const read = (p) => readFile(join(root, p), 'utf8');
 
 // app.js が読み込むモジュールを全て取り込む。
 // ここに書き漏らすと単一ファイル版だけ 404 になり、機能が丸ごと無効化される。
-const MODULES = ['config.js', 'crypto.js', 'profile.js'];
+const MODULES = ['config.js', 'crypto.js', 'profile.js', 'offers.js'];
 
 const [html, css, appJs, feed, shops, ...moduleSources] = await Promise.all([
   read('app/index.html'),

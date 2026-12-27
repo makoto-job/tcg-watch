@@ -666,6 +666,8 @@ export async function fetchOfficialItems(config, opts = {}) {
         // false のとき publishedAt は取得時刻であって掲載日ではない。
         // 表示側はこれを見て「◯分前」と言わないこと。
         publishedAtKnown,
+        // 受付中かを情報源から判断できない抽選。表示側で「受付状況 未確認」と出す。
+        applyStatusUnknown: site.applyStatusUnknown === true,
         ips,
         feedUrl: site.url,
         // 第2フェーズの拡張フィールド（区画Gが後から付与する）

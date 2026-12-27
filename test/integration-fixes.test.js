@@ -808,7 +808,7 @@ test('mergeSameProduct: 同じ商品名は1件にまとめ、他店を otherShop
     mk('A店', 'https://a.example.com/1', '2026-09-10T00:00:00.000Z'),
     mk('B店', 'https://b.example.com/1', '2026-09-09T00:00:00.000Z'),
     mk('C店', 'https://c.example.com/1', null),
-  ]);
+  ], new Date('2026-09-01T00:00:00Z'));
   assert.equal(out.length, 1, '1件にまとまること');
   assert.equal(out[0].destLabel, 'B店', '締切が近い店が代表になること');
   assert.equal(out[0].otherShops.length, 2, '他店が残ること');

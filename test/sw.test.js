@@ -100,7 +100,7 @@ test('通信できるときは、キャッシュがあっても新しいほう�
   const req = { url: 'https://example.test/feed.json' };
 
   // 先にキャッシュへ古いものを入れておく
-  const cache = await sandbox.caches.open('tcg-watch-runtime-v4');
+  const cache = await sandbox.caches.open('tcg-watch-runtime-v5');
   await cache.put(req, new FakeResponse('{"generatedAt":"old"}'));
 
   const res = await feedNetworkFirst(req);
@@ -114,7 +114,7 @@ test('通信できたら、そのままキャッシュを新しくする', async
   });
   const req = { url: 'https://example.test/feed.json' };
   await feedNetworkFirst(req);
-  const cache = await sandbox.caches.open('tcg-watch-runtime-v4');
+  const cache = await sandbox.caches.open('tcg-watch-runtime-v5');
   const stored = await cache.match(req);
   assert.ok(stored, 'キャッシュに入っていない');
   assert.equal(await stored.text(), '{"generatedAt":"new"}');
@@ -125,7 +125,7 @@ test('圏外ならキャッシュを返す（画面を真っ白にしない）',
     fetchImpl: async () => { throw new Error('offline'); },
   });
   const req = { url: 'https://example.test/feed.json' };
-  const cache = await sandbox.caches.open('tcg-watch-runtime-v4');
+  const cache = await sandbox.caches.open('tcg-watch-runtime-v5');
   await cache.put(req, new FakeResponse('{"generatedAt":"old"}'));
 
   const res = await feedNetworkFirst(req);
@@ -145,7 +145,7 @@ test('サーバーが404を返したらキャッシュに落とす（404を配�
     fetchImpl: async () => new FakeResponse('not found', { status: 404 }),
   });
   const req = { url: 'https://example.test/feed.json' };
-  const cache = await sandbox.caches.open('tcg-watch-runtime-v4');
+  const cache = await sandbox.caches.open('tcg-watch-runtime-v5');
   await cache.put(req, new FakeResponse('{"generatedAt":"old"}'));
   const res = await feedNetworkFirst(req);
   assert.equal(await res.text(), '{"generatedAt":"old"}');
@@ -157,7 +157,7 @@ test('通信が遅すぎるときは待ち続けずキャッシュを出す', as
     fetchImpl: () => new Promise((resolve) => setTimeout(() => resolve(new FakeResponse('{"generatedAt":"slow"}')), 5000)),
   });
   const req = { url: 'https://example.test/feed.json' };
-  const cache = await sandbox.caches.open('tcg-watch-runtime-v4');
+  const cache = await sandbox.caches.open('tcg-watch-runtime-v5');
   await cache.put(req, new FakeResponse('{"generatedAt":"old"}'));
 
   const started = Date.now();
@@ -178,7 +178,7 @@ test('アプリシェルは、キャッシュがあっても新しいほうを�
     fetchImpl: async () => new FakeResponse('// 修正ずみ'),
   });
   const req = { url: 'https://example.test/app/app.js' };
-  const cache = await sandbox.caches.open('tcg-watch-v4');
+  const cache = await sandbox.caches.open('tcg-watch-v5');
   await cache.put(req, new FakeResponse('// 古い'));
 
   const res = await shellNetworkFirst(req);
@@ -190,7 +190,7 @@ test('アプリシェル: 圏外ならキャッシュで起動する', async () 
     fetchImpl: async () => { throw new Error('offline'); },
   });
   const req = { url: 'https://example.test/app/app.js' };
-  const cache = await sandbox.caches.open('tcg-watch-v4');
+  const cache = await sandbox.caches.open('tcg-watch-v5');
   await cache.put(req, new FakeResponse('// 古い'));
 
   const res = await shellNetworkFirst(req);
@@ -202,7 +202,7 @@ test('アプリシェル: 通信が遅すぎるときは待ち続けずキャッ
     fetchImpl: () => new Promise((resolve) => setTimeout(() => resolve(new FakeResponse('// おそい')), 5000)),
   });
   const req = { url: 'https://example.test/app/app.js' };
-  const cache = await sandbox.caches.open('tcg-watch-v4');
+  const cache = await sandbox.caches.open('tcg-watch-v5');
   await cache.put(req, new FakeResponse('// 古い'));
 
   const started = Date.now();

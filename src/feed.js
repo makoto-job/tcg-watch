@@ -11,9 +11,13 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { resolveFromRoot } from './config.js';
 import { normalizePrefecture } from './prefecture.js';
+import { isTruncatedTitle } from './enrich.js';
 
 /** feed.json のスキーマバージョン */
 export const FEED_VERSION = 1;
+
+/** 1商品に持たせる「ほかの店」の上限 */
+export const MAX_OTHER_SHOPS = 24;
 
 /** summary の最大文字数 */
 export const SUMMARY_MAX = 200;
@@ -120,8 +124,18 @@ export function toFeedItem(rankedItem, opts = {}) {
     otherShops: Array.isArray(it.otherShops)
       ? it.otherShops
           .filter((o) => o && typeof o.label === 'string' && isHttpUrl(o.url))
-          .map((o) => ({ label: o.label, url: o.url }))
-          .slice(0, 12)
+          .map((o) => ({
+            label: o.label,
+            url: o.url,
+            // 代表の店が締切を過ぎたとき、アプリが次の店へ切り替えるための情報
+            startsAt: toIso(o.startsAt) || null,
+            deadline: toIso(o.deadline) || null,
+            applyVerified: o.applyVerified === true,
+            applyStatusUnknown: o.applyStatusUnknown === true,
+            prefecture: normalizePrefecture(o.prefecture),
+            deliveryType: typeof o.deliveryType === 'string' ? o.deliveryType : '',
+          }))
+          .slice(0, MAX_OTHER_SHOPS)
       : [],
   };
 }
@@ -163,7 +177,8 @@ export function isHttpUrl(v) {
  * @param {Array<object>} items publishedAt 降順に並んだ一覧
  * @returns {Array<object>}
  */
-export function mergeSameProduct(items) {
+export function mergeSameProduct(items, now = Date.now()) {
+  const nowMs = now instanceof Date ? now.getTime() : Number(now) || Date.now();
   const list = Array.isArray(items) ? items : [];
   const keyOf = (it) =>
     String(it.title || '')
@@ -172,8 +187,9 @@ export function mergeSameProduct(items) {
       .toLowerCase();
 
   const groups = new Map();
-  for (const it of list) {
-    const k = keyOf(it);
+  for (const [i, it] of list.entries()) {
+    // 途中で切れた商品名（「…」で終わる）は、別の商品でも同じ文字列になる。まとめない。
+    const k = isTruncatedTitle(it.title) ? `#${i}` : keyOf(it);
     if (!k) continue;
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(it);
@@ -189,6 +205,10 @@ export function mergeSameProduct(items) {
     const sorted = group.slice().sort((a, b) => {
       const da = Date.parse(a.deadline);
       const db = Date.parse(b.deadline);
+      // 締切を過ぎた店を代表にすると、まだ応募できる店ごと一覧から消える
+      const expiredA = Number.isFinite(da) && da < nowMs;
+      const expiredB = Number.isFinite(db) && db < nowMs;
+      if (expiredA !== expiredB) return expiredA ? 1 : -1;
       const va = Number.isFinite(da) ? da : Infinity;
       const vb = Number.isFinite(db) ? db : Infinity;
       if (va !== vb) return va - vb;
@@ -200,9 +220,18 @@ export function mergeSameProduct(items) {
       ...rep,
       // 他にも応募できる店があることを示す（アプリ側で「他N店」と出せる）
       otherShops: others
-        .map((o) => ({ label: o.destLabel || o.sourceName || '', url: o.destUrl || o.url || '' }))
+        .map((o) => ({
+          label: o.destLabel || o.sourceName || '',
+          url: o.destUrl || o.url || '',
+          startsAt: o.startsAt || null,
+          deadline: o.deadline || null,
+          applyVerified: o.applyVerified === true,
+          applyStatusUnknown: o.applyStatusUnknown === true,
+          prefecture: o.prefecture || '',
+          deliveryType: o.deliveryType || '',
+        }))
         .filter((o) => o.label && /^https?:\/\//i.test(o.url))
-        .slice(0, 12),
+        .slice(0, MAX_OTHER_SHOPS),
     });
   }
 
@@ -419,7 +448,7 @@ export function buildFeedJson({ ranked = [], top = [], tweetUrl = null, now = ne
   // 同じ商品が複数の店に出ている場合は先に1件へ集約する。
   // これを後回しにすると、受付中の抽選を優先確保する処理が
   // 重複したまま枠を埋めてしまう。
-  const merged = mergeSameProduct(allItems);
+  const merged = mergeSameProduct(allItems, now);
   const items = merged.slice(0, Math.max(0, maxItems));
 
   // 最新順に切るだけだと、記事数の多いIP（ポケカ・ワンピ）が枠を埋めてしまい、
